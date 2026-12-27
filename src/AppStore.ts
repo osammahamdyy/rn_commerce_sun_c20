@@ -1,10 +1,11 @@
 import {configureStore, createStore} from "@reduxjs/toolkit";
 import cartSlice from "@/features/cart/cart_slice/CartSlice.ts";
 import {useDispatch, useSelector} from "react-redux";
-
+import wishlistSlice from "@/features/wishlist/wishlist_slice/WishlistSlice.ts";
 export const appStore = configureStore({
     reducer: {
         cart: cartSlice,
+         wishlist: wishlistSlice, 
     }
 });
 

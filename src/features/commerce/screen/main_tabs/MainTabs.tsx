@@ -5,6 +5,7 @@ import {appColors} from "@/core/AppColors.ts";
 import {useEffect} from "react";
 import {useAppDispatch} from "@/AppStore.ts";
 import {getCartThunk} from "@/features/cart/cart_slice/CartSlice.ts";
+import WishlistScreen from "@/features/wishlist/screens/WishlistScreen.tsx";
 
 function TabIcon({focused, imageSource}: { focused: boolean, imageSource: ImageSourcePropType }) {
     return (
@@ -46,7 +47,7 @@ export default function MainTabsScreen() {
         <Tab.Screen name={"Categories"} component={HomeTab} options={{
             tabBarIcon: ({focused}) => <TabIcon focused={focused} imageSource={require("@assets/ic_cart.png")}/>
         }}/>
-        <Tab.Screen name={"WishList"} component={HomeTab} options={{
+        <Tab.Screen name={"WishList"}component={WishlistScreen} options={{
             tabBarIcon: ({focused}) => <TabIcon focused={focused}
                                                 imageSource={require("@assets/ic_wishlist.png")}/>
         }}/>
